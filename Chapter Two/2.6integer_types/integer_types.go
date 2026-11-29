@@ -3,13 +3,15 @@ package main
 import "fmt"
 
 func main() {
+	var a int = -5
+	var b uint = 5
 
-	//有符号整数
-	//int8 8位
-	var a int
-	fmt.Print(a)
-	//无符号整数
-	// uint
-	var b uint
-	fmt.Print(b)
+	fmt.Println(a) // -5
+	fmt.Println(b) // 5
+
+	// 但 uint 不能存负数：
+	// var c uint = -1 // 这行会编译报错
+
+	// 把负数强转成 uint，会变成一个很大的数
+	fmt.Println(uint(a)) // 18446744073709551611（64 位平台）
 }
