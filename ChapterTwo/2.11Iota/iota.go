@@ -21,6 +21,4 @@ func main() {
 	fmt.Println(Thursday)
 	fmt.Println(Friday)
 	fmt.Println(Saturday)
-	
-
 }
