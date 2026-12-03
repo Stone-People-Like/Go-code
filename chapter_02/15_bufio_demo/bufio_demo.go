@@ -5,10 +5,14 @@ import (
 	"fmt"
 	"os"
 )
+
 func main() {
-	fmt.Print("请输入你的姓名")
+	fmt.Print("请输入你的姓名：")
+
 	receive := bufio.NewScanner(os.Stdin)
-	fmt.Scan()
+
+	receive.Scan()
 	line := receive.Text()
-	fmt.Print("你好，",line)
-}	
+	fmt.Println("你好，", line)
+
+}
