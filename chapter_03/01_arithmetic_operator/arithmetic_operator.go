@@ -1,6 +1,8 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+)
 
 func main() {
 	//算术运算符
@@ -10,4 +12,9 @@ func main() {
 	fmt.Println(a * b) //乘法运算
 	fmt.Println(a % b) //取余运算
 	fmt.Println(a / b) //除法运算，分母不能为零
+
+	//课后练习
+	var second int
+	fmt.Scan(&second)
+	fmt.Printf("%d分%d秒", second/60, second%60)
 }
