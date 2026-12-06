@@ -1,0 +1,9 @@
+[[configurations]]
+id = "go:run:chapter_05/04_for_range"
+name = "chapter_05/04_for_range: go run ."
+kind = "go"
+command = "go"
+args = ["build", "."]
+cwd = "chapter_05/04_for_range"
+debug-adapter = "delve"
+params = { executable = "go", goKind = "build", module = "chapter_05/04_for_range", programArgv = "[]", runAfterBuild = "true", scope = "file", target = "." }
